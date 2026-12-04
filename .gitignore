@@ -1,0 +1,26 @@
+# ---- macOS ----
+.DS_Store
+__MACOSX/
+._*
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- Entorno de desarrollo ----
+.idea/
+.vscode/
+*.swp
+
+# ---- Datos generados / temporales ----
+uploads/
+backend/uploads/
+data/*.db
+data/*.db.*
+data/backups/
+*.bak
+*.bak_*
+*.OLD_*

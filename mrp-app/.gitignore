@@ -1,0 +1,13 @@
+# base de datos y copias: son datos, no código
+data/*.db
+data/*.db.*
+data/backups/
+backend/mrp.db
+# ficheros importados
+backend/uploads/
+uploads/
+# entorno de python
+backend/.venv/
+__pycache__/
+*.pyc
+.DS_Store
